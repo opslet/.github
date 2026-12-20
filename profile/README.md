@@ -1,4 +1,8 @@
-# opslet
+<p align="center">
+  <img src="https://raw.githubusercontent.com/opslet/.github/main/assets/opslet-icon.svg" alt="opslet" width="72" height="72" />
+</p>
+
+<h1 align="center">opslet</h1>
 
 Lightweight remote operations ecosystem built around a zero-dependency C11 agent (`opslet`), CLI control client (`opsctl`), official SDKs, and a single-file Web Console.
 
